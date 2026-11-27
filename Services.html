@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zobam Drinks | Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" type="image/x-icon" href="img/New Zobam Drinks Logo-03 1.png">  
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="bootstrap-icons-1.11.3/bootstrap-icons-1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 z-50 bg-black flex-col flex opacity-0 pointer-events-none 
+    overflow-hidden">
+        <div class="flex items-stretch border-b border-white/20">
+            <div class="flex items-center pl-5 md:pl-10 py-5 shrink-0">
+                <a href="index.html">
+                    <img src="img/New Zobam Drinks Logo-11 1.jpg" alt="Logo" class="w-20 md:w-28 brightness-0 invert">
+                </a>
+            </div>
+            <!-- Close button -->
+            <button id="close-menu" class=" px-4 flex items-center self-stretch shrink-0 
+            ml-auto">
+                <i class="bi bi-x text-5xl md:text-6xl text-[#5E48DB]"></i>
+            </button>
+        </div>
+
+        <ul class="flex flex-col px-5 md:px-10 mt-14 md:mt-20 mb-[120px] md:mb-[170px] gap-5 md:gap-9flex flex-col px-6 
+        space-y-5">
+            <li class="menu-item">
+                <a href="index.html" class="text-white font-bold text-sm md:text-xl tracking-wide
+                transition">
+                    HOME
+                </a>
+            </li>
+            <li class="menu-item">
+                <a href="About-us.html" class="text-white font-bold text-sm md:text-xl tracking-wide
+                transition">
+                    ABOUT
+                </a>
+            </li>
+            <li class="menu-item ">
+                <a href="Drinks.Html" class="text-white font-bold text-sm md:text-xl tracking-wide transition">
+                    DRINKS
+                </a>
+            </li>
+            <li class="menu-item">
+                <a onclick="handleNavClick('top')" class="text-white font-bold text-sm md:text-xl tracking-wide transition">
+                    SERVICES
+                </a>
+            </li>
+            <li class="menu-item ">
+                <a href="Gallery.html" class=" text-white font-bold text-sm md:text-xl tracking-wide transition">
+                    GALLERY
+                </a>
+            </li>
+            <li class="menu-item ">
+                <a href="Contact.html" class="text-white font-bold text-sm md:text-xl tracking-wide transition">
+                    CONTACT
+                </a>
+            </li>
+            <li class="menu-item">
+                <a href="Drinks.Html">
+                    <button id="nav-btn" class="rounded-3xl py-2 px-5 text-dark hover:border-none bg-white text-sm
+                    md:text-xl transition-all duration-300 hover:scale-90 active:scale-90 slider-btn">
+                        LET'S TALK
+                    </button>
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Navbar -->
+    <section id="services" class="w-full">
+        <nav id="navbar" class="flex justify-between items-center px-5 md:px-10 lg:px-16 py-5 w-full transition-all 
+        duration-300 fixed z-40">
+            <div>
+                <a href="index.html" class="">
+                    <img src="img/New Zobam Drinks Logo-11 1.jpg" alt="Logo" class="w-20 lg:w-24">
+                </a>
+            </div>
+            
+            <div class="flex space-x-10 hidden lg:block">
+                <div class="relative group inline-block">
+                    <a href="index.html" class="nav-link text-[#FFFFFF99] hover:text-white text-sm font-bold">
+                        HOME
+                        <span class="absolute bottom-0 left-0 h-[1px] w-0 bg-white transition-all duration-300 
+                        group-hover:w-full"></span>
+                    </a>
+                </div>
+                <div class="relative group inline-block">
+                    <a href="About-us.html" class="nav-link text-[#FFFFFF99] hover:text-white text-sm font-bold">
+                        ABOUT
+                        <span class="absolute bottom-0 left-0 h-[1px] w-0 bg-white transition-all duration-300 
+                        group-hover:w-full"></span>
+                    </a>
+                </div>
+                <div class="relative group inline-block">
+                    <a href="Drinks.Html" class="nav-link text-[#FFFFFF99] hover:text-white text-sm font-bold">
+                        DRINKS
+                        <span class="absolute bottom-0 left-0 h-[1px] w-0 bg-white transition-all duration-300 
+                        group-hover:w-full"></span>
+                    </a>
+                </div>
+                <div class="relative group inline-block">
+                    <a href="Services.html" class="nav-link text-[#FFFFFF99] hover:text-white text-sm font-bold">
+                        SERVICES
+                        <span class="absolute bottom-0 left-0 h-[1px] w-0 bg-white transition-all duration-300 
+                        group-hover:w-full"></span>
+                    </a>
+                </div>
+                <div class="relative group inline-block">
+                    <a href="Gallery.html" class="nav-link text-[#FFFFFF99] hover:text-white text-sm font-bold">
+                        GALLERY
+                        <span class="absolute bottom-0 left-0 h-[1px] w-0 bg-white transition-all duration-300 
+                        group-hover:w-full"></span>
+                    </a>
+                </div>
+                <div class="relative group inline-block">
+                    <a href="Contact.html" class="nav-link text-[#FFFFFF99] hover:text-white text-sm font-bold">
+                        CONTACT
+                        <span class="absolute bottom-0 left-0 h-[1px] w-0 bg-white transition-all duration-300 
+                        group-hover:w-full"></span>
+                    </a>   
+                </div> 
+            </div>
+
+            <div class="flex space-x-5 hidden lg:block">
+                <a href="cart-1.html">
+                    <button class="relative text-white transition-all duration-300 hover:scale-90 active:scale-90 
+                    slider-btn" aria-label="Cart">
+                        <i class="bi bi-cart3"></i>
+                        <span class="absolute -top-2 -right-2 bg-red-600 text-white text-[10px] rounded-full h-4 w-4 flex 
+                        items-center justify-center">
+                            2
+                        </span>
+                    </button>
+                </a>
+                <a href="Drinks.Html">
+                    <button class="rounded-3xl py-2 px-5 text-dark hover:border-none bg-white text-sm
+                    transition-all duration-300 hover:scale-90 active:scale-90 slider-btn">
+                        LET'S TALK
+                    </button>
+                </a>
+            </div>
+
+            <div class="flex items-center space-x-5 lg:hidden">
+                <a href="cart-1.html">
+                    <button class="relative text-white transition-all duration-300 hover:scale-90 active:scale-90 
+                    slider-btn" aria-label="Cart">
+                        <i class="bi bi-cart3"></i>
+                        <span class="absolute -top-2 -right-2 bg-red-600 text-white text-[10px] rounded-full h-4 w-4 flex 
+                        items-center justify-center">
+                            2
+                        </span>
+                    </button>
+                </a>
+
+                <!-- Hamburger (mobile only) -->
+                <button id="hamburger-btn" class="lg:hidden flex flex-col gap-1.5 p-2 text-end">
+                    <span class="ham-line block w-6 h-0.5 bg-white transition-all duration-300"></span>
+                    <span class="ham-line block w-6 h-0.5 bg-white transition-all duration-300"></span>
+                    <span class="ham-line block w-6 h-0.5 bg-white transition-all duration-300"></span>
+                </button>
+            </div>
+        </nav>
+    
+        <div id="top" class="relative h-[600px] lg:h-[580px] flex items-end overflow-hidden">
+            <!-- Background image -->
+            <img src="img/Rectangle 116 (5).jpg" alt="Champagne glasses and strawberries being poured" class="absolute 
+            inset-0 w-full h-full object-cover z-0">
+ 
+            <!-- Dark overlay on top of the image -->
+            <div class="absolute inset-0 +-10"></div>
+            
+            <!-- Giant background watermark text -->
+            <h1 class="absolute top-28 md:top-14 lg:top-10 xl:-top-4 left-1/2 -translate-x-1/2 text-[80px] md:text-[165px] 
+            lg:text-[223px] xl:text-[295px] font-extrabold uppercase text-white/10 select-none whitespace-nowrap 
+            pointer-events-none z-10">
+                SERVICES
+            </h1>
+ 
+            <div class="relative z-20 px-6 md:px-10 lg:px-16 pb-72 md:pb-56 lg:pb-48 xl:pb-44 w-full">
+                <p class="text-[#FFFFFF] text-xs tracking-[0.3em] uppercase mb-12">
+                    OUR SERVICES
+                </p>
+                <h2 class="text-[27px] md:text-6xl font-extrabold uppercase leading-tight">
+                    <span class="">
+                        <span class="text-white">ELEVATE</span> 
+                        <span class="text-[#F36867]"> EVERY EVENT </span>
+                    </span><br/>
+                    <span class="text-white">
+                        WITH ZOBAM TOUCH
+                    </span>
+                </h2>
+            </div>
+            <div class="absolute bottom-0 left-0 bg-white rounded-tr-[20px]"></div>
+        </div>
+    </section>
+
+    <!-- About The Services Rendered -->
+    <section class="mt-24 px-5 md:px-10 lg:px-16">
+        <div class="flex flex-col-reverse md:flex-row md:space-x-14 gap-8 md:gap-0">
+            <div class="relative flex justify-center items-center">
+                <div>
+                    <img src="img/Rectangle 115.jpg" alt="" class="w-[1600px]">
+                </div>
+                <div class="absolute flex items-center w-24 h-24 rounded-full border border-8 cursor-pointer
+                border-[#00000080] bg-white">
+                    <img src="img/play.jpg" alt="" class="w-10 m-auto">
+                </div>
+            </div>
+            <div>
+                <h1 class="text-3xl sm:text-4xl md:text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight">
+                    LUXURY EXPERIENCES TAILORED TO EVERY OCCASION
+                </h1>
+                <P class="pt-7">
+                    At ZOBAM DRINKS, we go beyond serving beverages — we craft moments. Whether
+                    you're hosting a private party, a corporate gala, or a wedding celebration,
+                    our expert team brings a curated cocktail experience to your doorstep. Explore our
+                    signature services, each designed to meet different occasions and guest expectations
+                    with style, flavor, and finesse.
+                </P>
+            </div>
+        </div>
+
+        <div class="flex flex-col-reverse md:flex-row md:space-x-14">
+            <div class="mt-12">
+                <img src="img/Rectangle 118 (2).jpg" alt="" class="w-[1700px]">
+            </div>
+            <div class="mt-12 lg:mt-7 xl:-mt-32">
+                <img src="img/Rectangle 117.jpg" alt="img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Rendered -->
+    <section class="mx-auto mt-16">
+        <!-- Item 01 -->
+        <div class="service-item px-6 md:px-16 lg:px-20 py-8 md:py-10 flex items-start gap-4 md:gap-10 lg:gap-16 xl:gap-80">
+            <span class="text-sm text-[#3D5044] pt-1 w-6 shrink-0">
+                01
+            </span>
+            <div class="flex-1">
+                <h2 class="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-semibold tracking-tight text-gray-900 
+                leading-tight">
+                    EXHIBITION COCKTAIL/MOCKTAIL BAR HIRE
+                </h2>
+                <p class="mt-3 text-sm">
+                    Attract Crowds, Impress Guests
+                </p>
+                <div class="service-detail cursor-pointer">
+                    <div class="service-detail-inner">
+                        <p class="mt-4 text-sm text-[#3D5044] max-w-2xl leading-relaxed">
+                            From intimate ceremonies to grand receptions, we craft bespoke drink experiences that
+                            match your love story, complete with signature cocktails named after your big day.
+                        </p>
+                        <a href="Package.html">
+                            <button class="mt-5 px-5 py-2.5 text-xs font-semibold tracking-wide text-[#152C1E] border 
+                            border-gray-900 rounded-md hover:bg-gray-900 hover:text-white transition-colors slider-btn 
+                            transition-all duration-300 hover:scale-90 active:scale-90">
+                                VIEW PACKAGES
+                            </button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Item 02 -->
+        <div class="service-item alt-hover px-6 md:px-16 lg:px-20 border-t border-gray-200 py-8 md:py-10 flex items-start 
+        gap-4 md:gap-10 lg:gap-16 xl:gap-80">
+            <span class="text-sm text-[#3D5044] pt-1 w-6 shrink-0">
+                02
+            </span>
+            <div class="flex-1">
+                <h2 class="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-semibold tracking-tight text-gray-900 
+                leading-tight">
+                    WEDDING PACKAGES
+                </h2>
+                <p class="mt-3 text-sm">
+                    Celebrate Love with Signature Sips
+                </p>
+                <div class="service-detail cursor-pointer">
+                    <div class="service-detail-inner">
+                        <p class="mt-4 text-sm text-[#3D5044] max-w-2xl leading-relaxed">
+                            Create unforgettable toasts and cocktail moments with our elegant wedding bar
+                            services. From welcome drinks to cocktail hour, we handle everything with sophistication
+                            and flair.
+                        </p>
+                        <a href="Package.html">
+                            <button class="mt-5 px-5 py-2.5 text-xs font-semibold tracking-wide text-[#152C1E] border 
+                            border-gray-900 rounded-md hover:bg-gray-900 hover:text-white transition-colors slider-btn 
+                            transition-all duration-300 hover:scale-90 active:scale-90">
+                                VIEW PACKAGES
+                            </button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Item 03 -->
+        <div class="service-item px-6 md:px-16 lg:px-20 border-t border-gray-200 py-8 md:py-10 flex items-start gap-4 
+        md:gap-10 lg:gap-16 xl:gap-80">
+            <span class="text-sm text-[#3D5044] pt-1 w-6 shrink-0">
+                03
+            </span>
+            <div class="flex-1">
+                <h2 class="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-semibold tracking-tight text-gray-900 
+                leading-tight">
+                    COCKTAIL MASTERCLASS
+                </h2>
+                <p class="mt-3 text-sm">
+                    Mix, Shake, and Master the Art of Cocktails
+                </p>
+                <div class="service-detail cursor-pointer">
+                    <div class="service-detail-inner">
+                        <p class="mt-4 text-sm text-[#3D5044] max-w-2xl leading-relaxed">
+                            Join our expert mixologists in a hands-on session that brings cocktail education to life. 
+                            Perfect for birthdays, team building, or curious enthusiasts — this experience blends
+                            learning with luxury.
+                        </p>
+                        <a href="Package.html">
+                            <button class="mt-5 px-5 py-2.5 text-xs font-semibold tracking-wide text-[#152C1E] border 
+                            border-gray-900 rounded-md hover:bg-gray-900 hover:text-white transition-colors slider-btn 
+                            transition-all duration-300 hover:scale-90 active:scale-90">
+                                VIEW PACKAGES
+                            </button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Item 04 -->
+        <div class="service-item alt-hover px-6 md:px-16 lg:px-20 border-t border-gray-200 py-8 md:py-10 flex items-start
+        gap-4 md:gap-10 lg:gap-16 xl:gap-80">
+            <span class="text-sm text-[#3D5044] pt-1 w-6 shrink-0">
+                04
+            </span>
+            <div class="flex-1">
+                <h2 class="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-semibold tracking-tight text-gray-900 
+                leading-tight">
+                    ZOBAM RENTALS (DRY HIRE)
+                </h2>
+                <p class="mt-3 text-sm">
+                    Your Vision, Our Equipment
+                </p>
+                <div class="service-detail cursor-pointer">
+                    <div class="service-detail-inner">
+                        <p class="mt-4 text-sm text-[#3D5044] max-w-2xl leading-relaxed">
+                            For DIY hosts and planners, we offer high-end rentals: mobile bars, glassware, accessories,
+                            and delivery/collection services.
+                        </p>
+                        <a href="Package.html">
+                            <button class="mt-5 px-5 py-2.5 text-xs font-semibold tracking-wide text-[#152C1E] border 
+                            border-gray-900 rounded-md hover:bg-gray-900 hover:text-white transition-colors slider-btn 
+                            transition-all duration-300 hover:scale-90 active:scale-90">
+                                VIEW PACKAGES
+                            </button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="border-t border-gray-200"></div>
+
+        <!-- Item 05 -->
+        <div class="service-item px-6 md:px-16 lg:px-20 border-t border-gray-200 py-8 md:py-10 flex items-start gap-4 
+        md:gap-10 lg:gap-16 xl:gap-80">
+            <span class="text-sm text-[#3D5044] pt-1 w-6 shrink-0">
+                05
+            </span>
+            <div class="flex-1">
+                <h2 class="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-semibold tracking-tight text-gray-900 
+                leading-tight">
+                    Bar Management & Staffing
+                </h2>
+                <p class="mt-3 text-sm">
+                    Seamless Service, From Planning to Pour
+                </p>
+                <div class="service-detail cursor-pointer">
+                    <div class="service-detail-inner">
+                        <p class="mt-4 text-sm text-[#3D5044] max-w-2xl leading-relaxed">
+                            We offer expert event consultation, professional mixologists, and full bar management for
+                            any scale of event. Let us handle logistics while you enjoy the celebration.
+                        </p>
+                        <a href="Package.html">
+                            <button class="mt-5 px-5 py-2.5 text-xs font-semibold tracking-wide text-[#152C1E] border 
+                            border-gray-900 rounded-md hover:bg-gray-900 hover:text-white transition-colors slider-btn 
+                            transition-all duration-300 hover:scale-90 active:scale-90">
+                                VIEW PACKAGES
+                            </button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-gray-200"></div>
+    </section>
+
+    <!-- Get Inquiries -->
+    <section class="grid lg:grid-cols-3 mt-20 bg-[#FEF2F2] rounded-xl mx-5 md:mx-10 lg:mx-16 overflow-hidden">
+        <div class="hidden lg:block">
+            <img src="img/Summer nobg 8 (2).jpg" alt="" class="w-80">
+        </div>
+        <div class="flex flex-col text-center px-5 py-8 md:w-full md:max-w-[360px] lg:max-w-none mx-auto">
+            <h1 class="text-2xl md:text-2xl xl:text-4xl text-[#152C1E] font-bold">
+                NEED A CUSTOM <br> EXPERIENCE?
+            </h1>
+            <p class="text-xs text-[#152C1E] text-center pt-4">
+                Our team is ready to bring your ideas to life. <br>
+                Let’s create something unforgettable.
+            </p>
+            <div class="flex justify-center inline-block slider-btn transition-all duration-300 hover:scale-90 
+            active:scale-90">
+                <a href="Contact.html" class=" text-xs text-white bg-[#0F1F15] border border-black rounded-[4px] mt-8
+                px-4 py-2">
+                    SEND AN INQUIRY
+                </a>
+            </div>
+        </div>
+        <div class="flex justify-end">
+            <img src="img/Summer nobg 8 (1).jpg" alt="" class="w-48 hidden lg:block">
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="grid md:grid-cols-3 mt-24 md:mb-5 xl:mb-0 px-5 md:px-10 lg:px-16">
+        <div class="flex flex-col items-start justify-center">
+            <div class="flex items-end">
+                <img src="img/New Zobam Drinks Logo-11 1 (1).jpg" alt="" class="w-20">
+            </div>
+            <div class="flex space-x-28 xl:space-x-36 mt-12 md:mt-20">
+                <div class="flex flex-col text-xs text-[#0F1F1599] space-y-4">
+                    <a href="index.html" class="hover:text-black">
+                        HOME
+                    </a>
+                    <a href="About-us.html" class="hover:text-black">
+                        ABOUT
+                    </a>
+                    <a href="Drinks.Html" class="hover:text-black">
+                        DRINKS
+                    </a>
+                    <a href="#services" class="hover:text-black">
+                        SERVICES
+                    </a>
+                </div>
+
+                <div class="flex flex-col text-xs text-[#0F1F1599] space-y-4">
+                    <a href="Gallery.html" class="hover:text-black">
+                        GALLERY
+                    </a>
+                    <a href="Contact.html" class="hover:text-black">
+                        CONTACT
+                    </a>
+                    <a href="Contact.html" class="hover:text-black">
+                        MAKE ENQUIRY
+                    </a>
+                </div>
+            </div>
+            <p class="text-xs pt-16 font-medium">
+                © 2025 ZOBAM DRINKS. ALL RIGHTS RESERVED.
+            </p>
+        </div>
+
+        <div class="hidden md:block">
+            <img src="img/Orange_Juice_Bottle_Mockup_3 1.jpg" alt="" class="w-[1000px]">
+        </div>
+
+        <div class="flex flex-col justify-center">
+            <div class="flex space-x-8 mt-14 md:mt-0">
+                <a href="">
+                    <img src="img/facebook.jpg" alt="icon" class="w-4">
+                </a>
+                <a href="">
+                    <img src="img/twitter (1).jpg" alt="icon" class="w-4">
+                </a>
+                <a href="">
+                    <img src="img/linkedin.png" alt="icon" class="w-4">
+                </a>
+                <a href="">
+                    <img src="img/instagram.png" alt="icon" class="w-4">
+                </a>
+            </div>
+            <p class="pt-14 text-sm pb-12">
+                GET EXCLUSIVE UPDATES, FRESH DROPS & RARE FLAVOURS - STRAIGHT TO YOUR INBOX.
+            </p>
+            <form class="flex items-center border-b border-gray-300 pb-3">
+                <input type="email" placeholder="ENTER YOUR EMAIL"class="flex-1 bg-transparent text-xs tracking-widest 
+                text-black placeholder-gray-400 focus:outline-none uppercase">
+                <button type="submit" class="text-black ml-4" aria-label="Submit">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3">
+                    </svg>
+                </button>
+            </form>
+            <div class="flex items-center justify-center gap-14 pt-14 md:pt-20 pb-10 md:pb-0">
+                <a href="" class="text-xs text-[#0F1F1599] hover:text-black">
+                    PRIVATE POLICY
+                </a>
+                <span class="text-4xl text-[#0F1F1599] -mt-6 flex justify-cente">
+                    .
+                </span>
+                <a href="" class="text-xs text-[#0F1F1599] hover:text-black">
+                    TERMS OF SERVICE
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <!-- Menu Button -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const hamburger       = document.getElementById('hamburger-btn');
+            const mobileMenu      = document.getElementById('mobile-menu');
+            const closeBtn        = document.getElementById('close-menu');
+            const menuSearchWrap  = document.getElementById('menu-search-wrap');
+            const menuSearchInput = menuSearchWrap ? document.querySelector('#menu-search-wrap input') : null;
+
+            if (!hamburger || !mobileMenu) return;
+
+            const menuItems = mobileMenu.querySelectorAll('.menu-item');
+
+            // Navbar mobile search
+            const mobileSearchIcon  = document.getElementById('mobileSearchIcon');
+            const mobileSearchInput = document.getElementById('mobileSearchInput');
+
+            if (mobileSearchIcon && mobileSearchInput) {
+                mobileSearchIcon.addEventListener('click', function() {
+                    if (mobileSearchInput.style.width === '0px' || mobileSearchInput.style.width === '0' || mobileSearchInput.style.width === '') {
+                        mobileSearchInput.style.width   = '130px';
+                        mobileSearchInput.style.opacity = '1';
+                        mobileSearchInput.focus();
+                    } else {
+                        mobileSearchInput.style.width   = '0';
+                        mobileSearchInput.style.opacity = '0';
+                        mobileSearchInput.blur();
+                    }
+                });
+
+                mobileSearchInput.addEventListener('blur', function() {
+                    if (this.value === '') {
+                        this.style.width   = '0';
+                        this.style.opacity = '0';
+                    }
+                });
+            }
+
+            // Menu overlay search
+            const menuSearchIcon      = document.getElementById('menuSearchIcon');
+            const menuSearchIconInput = document.getElementById('menuSearchInput');
+
+            if (menuSearchIcon && menuSearchIconInput) {
+                menuSearchIcon.addEventListener('click', function() {
+                    if (menuSearchIconInput.style.width === '0px' || menuSearchIconInput.style.width === '0' || menuSearchIconInput.style.width === '') {
+                        menuSearchIconInput.style.width   = '130px';
+                        menuSearchIconInput.style.opacity = '1';
+                        menuSearchIconInput.focus();
+                    } else {
+                        menuSearchIconInput.style.width   = '0';
+                        menuSearchIconInput.style.opacity = '0';
+                        menuSearchIconInput.blur();
+                    }
+                });
+
+                menuSearchIconInput.addEventListener('blur', function() {
+                    if (this.value === '') {
+                        this.style.width   = '0';
+                        this.style.opacity = '0';
+                    }
+                });
+            }
+
+            function closeMenu() {
+                hamburger.classList.remove('active');
+
+                if (menuSearchInput) {
+                    menuSearchInput.value = '';
+                    menuSearchInput.blur();
+                }
+
+                if (window.innerWidth < 768 && menuSearchWrap) {
+                    menuSearchWrap.style.display = 'none';
+                }
+
+                menuItems.forEach(el => el.classList.remove('animate'));
+
+                mobileMenu.style.opacity       = '0';
+                mobileMenu.style.pointerEvents = 'none';
+
+                setTimeout(() => {
+                    mobileMenu.style.display     = 'none';
+                    document.body.style.overflow = '';
+                }, 300);
+            }
+
+            // OPEN
+            hamburger.addEventListener('click', function () {
+                hamburger.classList.add('active');
+
+                if (window.innerWidth < 768 && menuSearchWrap) {
+                    menuSearchWrap.style.display = 'flex';
+                }
+
+                menuItems.forEach(el => el.classList.remove('animate'));
+
+                mobileMenu.style.opacity       = '0';
+                mobileMenu.style.pointerEvents = 'none';
+                mobileMenu.style.display       = 'flex';
+                document.body.style.overflow   = 'hidden';
+
+                setTimeout(() => {
+                    mobileMenu.style.opacity       = '1';
+                    mobileMenu.style.pointerEvents = 'all';
+                }, 10);
+
+                menuItems.forEach((el, index) => {
+                    setTimeout(() => {
+                        el.classList.add('animate');
+                    }, 300 + (index * 200));
+                });
+            });
+
+            // CLOSE button
+            closeBtn.addEventListener('click', function () {
+                document.body.style.overflow = '';
+                closeMenu();
+            });
+
+            // CLOSE on nav link click
+            window.handleNavClick = function(id) {
+                document.body.style.overflow = '';
+                closeMenu();
+                setTimeout(() => {
+                    const target = document.getElementById(id);
+                    if (target) target.scrollIntoView({ behavior: 'smooth' });
+                }, 320);
+            };
+        });
+    </script>
+
+    <!-- HandleNavClick -->
+    <script>
+        function handleNavClick(id) {
+        const menu = document.getElementById('mobile-menu');
+        menu.classList.add('opacity-0', 'pointer-events-none');
+        menu.classList.remove('opacity-100', 'pointer-events-auto');
+
+        document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+
+    <!-- Navbar -->
+    <script>
+        const navbar = document.getElementById('navbar');
+    
+        window.addEventListener('scroll', () => {
+        if (window.scrollY > 10) {
+            navbar.style.background = '#00000080';
+            navbar.style.boxShadow = '0 4px 24px rgba(0,0,0,0.08)';
+        } else {
+            navbar.style.background = 'transparent';
+            navbar.style.backdropFilter = 'none';
+            navbar.style.webkitBackdropFilter = 'none';
+            navbar.style.borderBottom = 'none';
+            navbar.style.boxShadow = 'none';
+        }
+        });
+    </script>
+
+    <!-- button touch effect -->
+    <script>
+        document.querySelectorAll('.slider-btn').forEach(btn => {
+        btn.addEventListener('touchstart', () => {
+            btn.style.transform = 'scale(0.92)';
+            btn.style.transition = 'transform 0.1s ease';
+        }, { passive: true });
+
+        btn.addEventListener('touchend', () => {
+            btn.style.transform = 'scale(1)';
+        }, { passive: true });
+
+        btn.addEventListener('touchcancel', () => {
+            btn.style.transform = 'scale(1)';
+        }, { passive: true });
+        });
+    </script>
+    
+</body>
+</html>
